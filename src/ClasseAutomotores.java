@@ -4,10 +4,6 @@ public class ClasseAutomotores {
 	String modeloAt;
 	String tipoAt;
 	
-	public ClasseAutomotores() {
-
-	}
-	
 	public ClasseAutomotores(String corPar, String marcaPar, String modeloPar, String tipoPar) {
 		this.corAt = corPar;
 		this.marcaAt = marcaPar;
@@ -23,27 +19,27 @@ public class ClasseAutomotores {
 		this.corAt = corAt;
 	}
 	
-	public String getCor() {
-		return corAt;
+	public String getMarca() {
+		return marcaAt;
 	}
 	
-	public void setCor (String corAt) {
-		this.corAt = corAt;
+	public void setMarca (String marcaAt) {
+		this.marcaAt = marcaAt;
 	}
 	
-	public String getCor() {
-		return corAt;
+	public String getModelo() {
+		return modeloAt;
 	}
 	
-	public void setCor (String corAt) {
-		this.corAt = corAt;
+	public void setModelo (String modeloAt) {
+		this.modeloAt = modeloAt;
 	}
 	
-	public String getCor() {
-		return corAt;
+	public String getTipo() {
+		return tipoAt;
 	}
 	
-	public void setCor (String corAt) {
-		this.corAt = corAt;
+	public void setTipo (String tipoAt) {
+		this.tipoAt = tipoAt;
 	}
 }
